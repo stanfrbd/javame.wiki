@@ -4,7 +4,7 @@
 -bash: javame.sh: line 10: syntax error near unexpected token `elif' <br>
 'bash: javame.sh: line 10: `elif [ $1 == "new" ] && [ $# -gt 2 ] <\p>
 
-# Execute this command, this will fix the CRLF file formatting from windows 
+# Execute this command, this will fix the CRLF file formatted by windows filesystem
 
 <p> tr -d '\r' < javame.sh > javame2.sh ; rm javame.sh ; mv javame2.sh javame.sh<\p>
 
