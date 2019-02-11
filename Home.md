@@ -12,4 +12,4 @@
 
 # Install a command to automatically convert CRLF files (Windows) to LF files (Unix)
 <p> sudo apt-get install dos2unix <\p>
-<p> Then, exit and relauch bash, and type the command : dos2unix <file> <\p>
+<p> Then, exit and relauch bash, and type the command : dos2unix [file] <\p>
